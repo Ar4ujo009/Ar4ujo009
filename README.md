@@ -1,24 +1,26 @@
-<h1 align="center">⚜️Welcome to my profile!⚜️</h1>
+<h1 align="center">Rafael | Systems Development Student</h1>
 
-###
+<p align="center">
+  <em>Aspiring Software Developer driven by a lifelong passion for technology and continuous learning.</em>
+</p>
 
-<br clear="both">
+<br>
 
-<p align="left">My name is Rafael, I'm from São Paulo Brazil.</p>
+## 👤 Professional Profile
 
-###
+Based in São Paulo, Brazil, I am currently pursuing academic studies in **Systems Development**. My practical journey in software engineering officially began in 2023, turning a childhood fascination with computing and technology into a dedicated career path.
 
-<h2 align="left">About me</h2>
+* **🎓 Academic Focus:** Currently deepening my knowledge in systems architecture, programming logic, and software development methodologies.
+* **🎯 Career Objectives:** I am actively preparing for international academic and professional opportunities, with the goal of studying and working abroad.
+* **💻 Development Philosophy:** Committed to continuous improvement—evolving early-career "spaghetti code" habits into clean, scalable, and maintainable architectures.
 
-###
+---
 
-<p align="left">✨ Creating spaghetti since 2023<br>📚  I'm currently studying Systems Delevopments<br>🎯 Goals: Study or work abroad<br>🎲 Fun fact: Since I was a child I love tecnology, I always intend to be in this area</p>
+## 🛠️ Technologies & Tools
 
-###
+Below are the programming languages, environments, and software I utilize for development, system design, and project management:
 
-<h2 align="left">I code with</h2>
-
-###
+<br>
 
 <div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/anaconda/anaconda-original.svg" height="36" alt="anaconda logo"  />
@@ -59,5 +61,3 @@
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unrealengine/unrealengine-original.svg" height="36" alt="unrealengine logo"  />
 </div>
-
-###
