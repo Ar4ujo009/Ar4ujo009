@@ -13,7 +13,7 @@
   <a href="https://www.linkedin.com/in/rafael-araujo-59549a3b3/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-221F22?style=flat-square&labelColor=78DCE8&color=221F22" alt="LinkedIn" />
   </a>
-  <a href="mailto:seu-email@exemplo.com">
+  <a href="mailto:rafafarias092009@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-221F22?style=flat-square&labelColor=A9DC76&color=221F22" alt="Email" />
   </a>
 </p>
