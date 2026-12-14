@@ -1,0 +1,89 @@
+<svg width="850" height="190" viewBox="0 0 850 190" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .repo-owner { font: 400 13px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #939293; }
+    .repo-name { font: 700 20px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #FFD866; }
+    .badge-type { font: 600 11px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #A9DC76; }
+    .desc { font: 400 13px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #FCFCFA; }
+    .detail { font: 400 12px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #C1C0C0; }
+    .code-hl { font: 600 12px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #78DCE8; }
+    .tag-txt { font: 600 11.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .mini-txt { font: 600 10px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #939293; }
+  </style>
+
+  
+  <rect width="850" height="190" rx="10" fill="#2D2A2E" />
+  <rect x="0.5" y="0.5" width="849" height="189" rx="9.5" stroke="#403E41" />
+
+  
+  <path d="M1 10C1 5.02944 5.02944 1 10 1H14V189H10C5.02944 189 1 184.971 1 180V10Z" fill="#221F22" />
+  <rect x="1" y="1" width="4" height="188" rx="2" fill="#FF6188" />
+
+  
+  <g transform="translate(28, 34)">
+    
+    <rect x="0" y="-13" width="14" height="16" rx="2" stroke="#78DCE8" stroke-width="1.5" />
+    <line x1="4" y1="-13" x2="4" y2="3" stroke="#78DCE8" stroke-width="1.5" />
+
+    <text x="24" y="0" class="repo-owner">Ar4ujo009 /</text>
+    <text x="116" y="0" class="repo-name">middle-click-minimize</text>
+
+    
+    <rect x="382" y="-15" width="96" height="20" rx="10" fill="#221F22" stroke="#5B595C" />
+    <text x="430" y="-1" text-anchor="middle" class="badge-type">WINDHAWK MOD</text>
+  </g>
+
+  
+  <text x="28" y="64" class="desc">Brings Linux/GNOME title-bar ergonomics natively to Windows.</text>
+
+  <text x="28" y="92" class="detail">
+    <tspan fill="#FF6188">▸</tspan> Middle-click any title bar to minimize, with configurable modifier keys
+  </text>
+  <text x="28" y="114" class="detail">
+    <tspan fill="#FF6188">▸</tspan> Hooks <tspan class="code-hl">DispatchMessage</tspan> &amp; validates <tspan class="code-hl">WS_MINIMIZEBOX</tspan> flags cleanly
+  </text>
+
+  
+  <g transform="translate(28, 138)">
+    <rect x="0" y="0" width="66" height="26" rx="5" fill="#221F22" stroke="#403E41" />
+    <circle cx="14" cy="13" r="4" fill="#FF6188" />
+    <text x="25" y="17" class="tag-txt" fill="#FCFCFA">C++</text>
+
+    <rect x="76" y="0" width="106" height="26" rx="5" fill="#221F22" stroke="#403E41" />
+    <circle cx="90" cy="13" r="4" fill="#78DCE8" />
+    <text x="101" y="17" class="tag-txt" fill="#FCFCFA">Win32 API</text>
+
+    <rect x="192" y="0" width="122" height="26" rx="5" fill="#221F22" stroke="#403E41" />
+    <circle cx="206" cy="13" r="4" fill="#FFD866" />
+    <text x="217" y="17" class="tag-txt" fill="#FCFCFA">Open Source</text>
+  </g>
+
+  
+  <line x1="600" y1="22" x2="600" y2="168" stroke="#403E41" stroke-width="1" />
+
+  
+  <g transform="translate(622, 26)">
+    
+    <rect x="0" y="0" width="204" height="104" rx="6" fill="#221F22" stroke="#5B595C" stroke-width="1.2" />
+    
+    <path d="M0.6 6C0.6 3.01766 3.01766 0.6 6 0.6H198C200.982 0.6 203.4 3.01766 203.4 6V24H0.6V6Z" fill="#363337" />
+    <line x1="0" y1="24" x2="204" y2="24" stroke="#403E41" />
+
+    
+    <line x1="156" y1="12" x2="164" y2="12" stroke="#FFD866" stroke-width="1.5" />
+    <rect x="172" y="8" width="7" height="7" stroke="#939293" stroke-width="1.2" />
+    <path d="M187 8L194 15M194 8L187 15" stroke="#FF6188" stroke-width="1.3" />
+
+    
+    <rect x="88" y="34" width="28" height="44" rx="14" fill="#2D2A2E" stroke="#78DCE8" stroke-width="1.5" />
+    <rect x="99" y="41" width="6" height="12" rx="3" fill="#FF6188" />
+    
+    <path d="M102 31V18M102 18L98 22M102 18L106 22" stroke="#A9DC76" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+
+    <text x="102" y="94" text-anchor="middle" class="mini-txt">MIDDLE-CLICK → MINIMIZE</text>
+  </g>
+
+  
+  <rect x="622" y="140" width="204" height="24" rx="5" fill="#221F22" stroke="#403E41" />
+  <text x="724" y="156" text-anchor="middle" class="tag-txt" fill="#A9DC76">github.com/Ar4ujo009 ↗</text>
+</svg>
