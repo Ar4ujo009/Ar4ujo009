@@ -34,14 +34,11 @@ Fluent in **English** and actively preparing for **international academic and so
 
 ### Featured Project
 
-#### [`middle-click-minimize`](https://github.com/Ar4ujo009/middle-click-minimize) &nbsp; ![C++](https://img.shields.io/badge/C%2B%2B-221F22?style=flat-square&logo=cplusplus&logoColor=FF6188) ![Win32](https://img.shields.io/badge/Win32_API-221F22?style=flat-square&logo=windows&logoColor=78DCE8) ![Windhawk](https://img.shields.io/badge/Windhawk_Mod-221F22?style=flat-square&logoColor=FFD866)
-
-An open-source Windows customization mod that brings GNOME/Linux title-bar ergonomics natively to Windows.
-
-* **What it solves:** Allows instant window minimization by middle-clicking any title bar, with configurable modifier-key combinations.
-* **Technical implementation:** Intercepts Windows message dispatching (`DispatchMessage`) and inspects native window style flags (`WS_MINIMIZEBOX`) to handle modern and legacy windows reliably with minimal resource footprint.
-
----
+<div align="center">
+  <a href="https://github.com/Ar4ujo009/middle-click-minimize">
+    <img src="./middle-click-minimize-card.svg" alt="middle-click-minimize - Windhawk C++ Mod" width="100%" />
+  </a>
+</div>
 
 ### Tech Stack & Environment
 
