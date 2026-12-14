@@ -6,7 +6,7 @@
   <a href="https://github.com/Ar4ujo009?tab=repositories">
     <img src="https://img.shields.io/badge/Since-2023-221F22?style=flat-square&labelColor=FF6188&color=221F22" alt="Since 2023" />
   </a>
-  <a href="https://aws.amazon.com/machine-learning/">
+  <a href="https://www.credly.com/badges/8991beaf-9668-4164-af8f-cfe42e0e7399/public_url">
     <img src="https://img.shields.io/badge/Cloud_%26_AI-AWS_Foundations-221F22?style=flat-square&labelColor=FC9867&color=221F22" alt="AWS AI" />
   </a>
   <img src="https://img.shields.io/badge/English-Fluent-221F22?style=flat-square&labelColor=AB9DF2&color=221F22" alt="Fluent in English" />
